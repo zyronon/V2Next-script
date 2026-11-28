@@ -360,13 +360,16 @@
                   <div class="row ">
                     <label class="item-title">v2新帖挂件</label>
                     <div class="wrapper">
-                      <BaseSwitch v-model="config.notice.loopCheckNotice"/>
+                      <BaseSwitch v-model="config.showNewPostWidget"/>
                     </div>
                   </div>
                   <div class="desc">
                     脚本地址：https://greasyfork.org/zh-CN/scripts/448472
                     加载版本号： 0.11
                     加载地址：https://update.greasyfork.org/scripts/448472/1074290/v2%E6%96%B0%E5%B8%96%E6%8C%82%E4%BB%B6.user.js
+                  </div>
+                  <div class="desc danger">
+                    提示：此项需要刷新页面才能生效
                   </div>
                 </div>
 
@@ -713,6 +716,7 @@ export default {
       .modal-content {
         background: var(--color-second-bg);
         flex: 1;
+        width: calc(100% - 15.8rem);//减去左侧 tabs 宽度，避免被长 URL 撑开
         height: 100%;
         box-sizing: border-box;
         padding-right: 1rem;
@@ -782,6 +786,7 @@ export default {
             font-size: 1.4rem;
             text-align: left;
             color: var(--color-font);
+            overflow-wrap: anywhere;
           }
 
           .project-desc {
