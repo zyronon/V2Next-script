@@ -650,6 +650,7 @@ export function getDefaultConfig(val: any = {}): Config {
     },
     replaceImgur: false,
     maxReplyCountLimit: 400,
+    showNewPostWidget: false,
   }, val)
 }
 

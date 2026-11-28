@@ -88,6 +88,8 @@ export interface Config {
   replaceImgur:boolean
   //最大回复限制，超出脚本停止运行
   maxReplyCountLimit:number
+  //显示v2新帖挂件
+  showNewPostWidget:boolean
 }
 
 export enum PageType {
